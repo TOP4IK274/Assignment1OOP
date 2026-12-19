@@ -25,7 +25,8 @@ public class MyApplication {
         }
         sc.close();
 
-        System.out.println(shape.calculatePerimeter());
-        System.out.println(shape.getLongest());
+        System.out.println("Perimeter: " + shape.calculatePerimeter());
+        System.out.println("Longest side: " + shape.getLongest());
+        System.out.println("Average side: " + shape.getAverageSide());
     }
 }
